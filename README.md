@@ -80,7 +80,7 @@ async function fetchAndPost(srcRawUrl, targetApi, token) {
 Our file structure
 ------------------------------------------
 Very simple: https://github.com/FnN-Group/FnN-Custom-API **/what-ever.json** 
-Current files are: `Asteria-Api.json`
+Current files are: `Asteria-API.json`, `Athena-API.json`
 
 Quickstart (replace with your real commands)
 --------------------------------------------
